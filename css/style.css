@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    display: flex; /*Faz com que os itens dentro da tag section tenham o mesmo comprimento*/
+    height: 100vh; /*Altura*/
+    width: 100%; /*Comprimento*/
+    align-items: center; /*Alinha os itens no centro da página*/
+    justify-content: center;
+    background: #4070f4;
+}
+section .dots span{
+    position: absolute;
+    height: 10px;
+    width: 10px;
+    background: #fff; /*Cor dos pontos*/
+    border-radius: 50%;
+    transform: rotate(calc(var(--i) * (360deg / 15))) translateY(35px); /* Faz com que os pontos fiquem alinhados em um ângulo de 360 graus*/
+    animation: animate 1.5s linear infinite; /*Define uma animação infinita com tempo de atraso de 1.5 segundos*/
+    animation-delay: calc(var(--i) * 0.1s);
+    opacity: 1;
+}
+@keyframes animate {
+    0%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+    
+    }
+}
